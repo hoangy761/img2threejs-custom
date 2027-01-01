@@ -1,0 +1,10 @@
+[
+  ["11_Base_L","12_Base_C"], ["11_Base_R","12_Base_C"],
+  ["08_Boot_L","07_Shin_L"], ["07_Shin_L","06_Thigh_L"], ["06_Thigh_L","03_Pelvis"],
+  ["08_Boot_R","07_Shin_R"], ["07_Shin_R","06_Thigh_R"], ["06_Thigh_R","03_Pelvis"],
+  ["03_Pelvis","12_Base_C"], ["02_Torso","03_Pelvis"], ["01_Head","02_Torso"],
+  ["09_Side_L","07_Shin_L"], ["05_Forearm_L","04_Shoulder_L"], ["04_Shoulder_L","02_Torso"],
+  ["09_Side_R","07_Shin_R"], ["05_Forearm_R","04_Shoulder_R"], ["04_Shoulder_R","02_Torso"],
+  ["10_Hand_prop","05_Forearm_R"], ["14_Stack_L","13_Back_L"], ["14_Stack_R","13_Back_R"],
+  ["13_Back_R","13_Back_L"], ["13_Back_L","02_Torso"]
+]

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "name": "blender-export",
+  "version": "0.1.0",
+  "description": "Export the finished procedural Three.js model to GLB and to a verified .blend file",
+  "capabilities": [
+    { "from": "sculpt-spec", "to": "glb" },
+    { "from": "sculpt-spec", "to": "blend" }
+  ],
+  "requires": { "harness": ">=0.0.0", "coreApi": 1 }
+}

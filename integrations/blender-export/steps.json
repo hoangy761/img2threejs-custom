@@ -1,0 +1,24 @@
+[
+  {
+    "id": "export-glb",
+    "after": [],
+    "command": "python3 {plugin_dir}/export.py --kind glb --spec {spec} --workspace {workspace}",
+    "provides": {
+      "version": 1, "from": "sculpt-spec", "to": "glb",
+      "artifact": { "kind": "glb", "path": ".img2/artifacts/blender-export/model.glb" }
+    },
+    "deterministic": false,
+    "timeoutSeconds": 300
+  },
+  {
+    "id": "export-blend",
+    "after": [],
+    "command": "python3 {plugin_dir}/export.py --kind blend --spec {spec} --workspace {workspace}",
+    "provides": {
+      "version": 1, "from": "sculpt-spec", "to": "blend",
+      "artifact": { "kind": "blend", "path": ".img2/artifacts/blender-export/model.blend" }
+    },
+    "deterministic": false,
+    "timeoutSeconds": 900
+  }
+]

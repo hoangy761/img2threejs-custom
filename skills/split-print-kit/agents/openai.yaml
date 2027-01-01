@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tách mẫu in 3D và tạo chốt"
+  short_description: "Chọn chỗ tách, giữ chi tiết và màu, tạo chốt, kiểm tra STL"
+  default_prompt: "Dùng $split-print-kit để tách mẫu này theo đường ráp tự nhiên, giữ hình học và vật liệu gốc cho từng bộ phận, tạo chốt định vị, kiểm tra đường lắp và xuất STL."
